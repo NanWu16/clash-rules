@@ -1,0 +1,39 @@
+payload:
+  - DOMAIN-SUFFIX,adobe.com
+  - DOMAIN-SUFFIX,adobe.io
+  - DOMAIN-SUFFIX,adobelogin.com
+  - DOMAIN-SUFFIX,adobecc.com
+  - DOMAIN-SUFFIX,adobestats.io
+  - DOMAIN-SUFFIX,adobe-dns.com
+  - DOMAIN-SUFFIX,behance.net
+  - DOMAIN-SUFFIX,typekit.net
+  - DOMAIN-SUFFIX,adobesc.com
+  - DOMAIN-SUFFIX,adobeoobe.com
+  - DOMAIN-SUFFIX,adobepip.com
+  - DOMAIN-SUFFIX,adobeexchange.com
+  - DOMAIN-SUFFIX,adobe.io.edgekey.net
+  - DOMAIN-KEYWORD,adobe
+  - DOMAIN-SUFFIX,adobeid-na1.services.adobe.com
+  - DOMAIN-SUFFIX,lcs-cops.adobe.io
+  - DOMAIN-SUFFIX,prod.adobegenuine.com
+  - DOMAIN-SUFFIX,assets.adobedtm.com
+rules:
+  # 阻止 Adobe 相关服务器
+  - DOMAIN-SUFFIX,adobe.com,REJECT
+  - DOMAIN-SUFFIX,adobe.io,REJECT
+  - DOMAIN-SUFFIX,adobelogin.com,REJECT
+  - DOMAIN-SUFFIX,adobecc.com,REJECT
+  - DOMAIN-SUFFIX,adobestats.io,REJECT
+  - DOMAIN-SUFFIX,adobe-dns.com,REJECT
+  - DOMAIN-SUFFIX,behance.net,REJECT
+  - DOMAIN-SUFFIX,typekit.net,REJECT
+  - DOMAIN-SUFFIX,adobesc.com,REJECT
+  - DOMAIN-SUFFIX,adobeoobe.com,REJECT
+  - DOMAIN-SUFFIX,adobepip.com,REJECT
+  - DOMAIN-SUFFIX,adobeexchange.com,REJECT
+  - DOMAIN-SUFFIX,adobe.io.edgekey.net,REJECT
+  - DOMAIN-KEYWORD,adobe,REJECT
+  - DOMAIN-SUFFIX,adobeid-na1.services.adobe.com,REJECT
+  - DOMAIN-SUFFIX,lcs-cops.adobe.io,REJECT
+  - DOMAIN-SUFFIX,prod.adobegenuine.com,REJECT
+  - DOMAIN-SUFFIX,assets.adobedtm.com,REJECT
